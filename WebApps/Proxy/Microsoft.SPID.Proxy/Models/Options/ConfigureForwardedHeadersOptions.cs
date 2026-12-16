@@ -31,14 +31,14 @@ namespace Microsoft.SPID.Proxy.Models.Options
 
 			if (knownNetworks?.Length > 0)
 			{
-				options.KnownNetworks.Clear();
+				options.KnownIPNetworks.Clear();
 				foreach (var network in knownNetworks)
 				{
 					var networkSplit = network.Split('/');
 					var prefix = networkSplit[0];
 					var prefixLength = int.Parse(networkSplit[1]);
 
-					options.KnownNetworks.Add(new AspNetCore.HttpOverrides.IPNetwork(IPAddress.Parse(prefix), prefixLength));
+					options.KnownIPNetworks.Add(new System.Net.IPNetwork(IPAddress.Parse(prefix), prefixLength));
 				}
 			}
 
