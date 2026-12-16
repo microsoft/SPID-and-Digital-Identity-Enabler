@@ -47,7 +47,7 @@ namespace CNS.Auth.Web
 			services.Configure<ForwardedHeadersOptions>(options =>
 			{
 				options.ForwardedHeaders = Microsoft.AspNetCore.HttpOverrides.ForwardedHeaders.All;
-				options.KnownNetworks.Clear();
+				options.KnownIPNetworks.Clear();
 				options.KnownProxies.Clear();
 			});
 

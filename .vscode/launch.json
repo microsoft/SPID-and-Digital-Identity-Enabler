@@ -10,7 +10,7 @@
             "request": "launch",
             "preLaunchTask": "build",
             // If you have changed target frameworks, make sure to update the program path.
-            "program": "${workspaceFolder}/WebApps/Proxy/Microsoft.SPID.Proxy/bin/net6.0/Microsoft.SPID.Proxy.dll",
+            "program": "${workspaceFolder}/WebApps/Proxy/Microsoft.SPID.Proxy/bin/net10.0/Microsoft.SPID.Proxy.dll",
             "args": [],
             "cwd": "${workspaceFolder}/WebApps/Proxy/Microsoft.SPID.Proxy",
             "stopAtEntry": false,
